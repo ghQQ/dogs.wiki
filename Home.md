@@ -1,0 +1,3 @@
+## Welcome to the Dogs wiki. This is the Home page.
+
+More to come soon...
